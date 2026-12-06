@@ -43,7 +43,7 @@ I bridge the gap between high-level business strategy, cross-functional stakehol
 <td>
 
 <strong>Total Contributions (last 12 months)</strong><br>
-<b><!--stat:overall-->3921<!--/stat:overall--></b>
+<b><!--stat:overall-->3875<!--/stat:overall--></b>
 
 </td><td>
 
@@ -120,6 +120,6 @@ flowchart LR
 - Representing: https://devstackph.com/
 - Representing: https://appdevbangkok.com/
 
-<!--updated: 2026-12-06T17:08:48Z-->
+<!--updated: 2026-12-06T23:22:00Z-->
 
 > “Ship fast, iterate faster.” — my working style 🚀
